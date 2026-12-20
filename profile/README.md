@@ -15,4 +15,4 @@ Foundry runs coding tasks in dependency order and checks each change against req
 
 Say one task formats prices and the next adds receipt totals. Before Foundry marks the project complete, it reruns the price checks on the combined code and verifies that the receipt shows the right total.
 
-[Explore Foundry](https://github.com/MadeByCinder/foundry#readme) · [Try the local demo](https://github.com/MadeByCinder/foundry/blob/main/docs/cli.md#live-demonstration) · [See the receipt example](https://github.com/MadeByCinder/foundry/blob/main/docs/milestone-02.md#example)
+[Browse the docs](https://github.com/MadeByCinder/foundry/blob/main/docs/index.md) · [Try the local demo](https://github.com/MadeByCinder/foundry/blob/main/docs/cli.md#live-demonstration) · [See the receipt example](https://github.com/MadeByCinder/foundry/blob/main/docs/milestone-02.md#example)
